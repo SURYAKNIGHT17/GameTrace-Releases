@@ -2,6 +2,8 @@
 
 **Game Trace** is a native Windows desktop application for **historical game discovery**, **save-state & forensic artifact inspection**, and **playtime chronometry reconstruction**. It finds both currently installed games and *previously installed / uninstalled* games whose traces still remain on your PC — without executing any game binaries or modifying your files.
 
+> **[⬇ Download Latest GameTrace.App.exe (Windows x64 Standalone)](https://github.com/SURYAKNIGHT17/GameTrace-Releases/releases/latest/download/GameTrace.App.exe)** · [All Releases](https://github.com/SURYAKNIGHT17/GameTrace-Releases/releases)
+
 ![Game Trace Dashboard](docs/screenshots/dashboard.jpg)
 
 ---
@@ -57,10 +59,9 @@ Game Trace performs **strictly read-only** discovery across your machine:
 ---
 
 ## How to Install & Run
-1. Go to the **[Releases](https://github.com/SURYAKNIGHT17/GameTrace-Releases/releases)** page.
-2. Download **`GameTrace.App.exe`** from the latest release (`v1.1.0`).
-3. Move `GameTrace.App.exe` to any folder you like (e.g., `Desktop\GameTrace\` or `Documents\GameTrace\`).
-4. Double-click **`GameTrace.App.exe`** to launch, then click **START DISCOVERY SCAN** → **Start Discovery Scan**.
+1. **[Click here to download `GameTrace.App.exe`](https://github.com/SURYAKNIGHT17/GameTrace-Releases/releases/latest/download/GameTrace.App.exe)** directly (or browse all versions on the **[Releases](https://github.com/SURYAKNIGHT17/GameTrace-Releases/releases)** page).
+2. Move `GameTrace.App.exe` to any folder you like (e.g., `Desktop\GameTrace\` or `Documents\GameTrace\`).
+3. Double-click **`GameTrace.App.exe`** to launch, then click **START DISCOVERY SCAN** → **Start Discovery Scan**.
 
 ---
 
