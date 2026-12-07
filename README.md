@@ -13,6 +13,12 @@
 - **High-Res Poster Library:** Fetches box art via SteamGridDB, IGDB, Steam Official CDN, and the **VNDB Kana API** (for visual novels, no login/API key required), with an offline procedural fallback inside a responsive frosted-glass poster grid.
 - **Adaptive Interface & Controls:** Features a collapsible sidebar, dynamic grid scaling when maximized, per-game Hide/Show toggles, a live title-bar status & responsiveness indicator, and an **Adaptive Color Matrix** that automatically extracts accent colors from custom wallpapers.
 
+### What's New in v1.2.0
+- **Smooth Async Poster Grid Scrolling:** Background-decoded thumbnails (`AsyncImageLoader`), frame-interpolated mouse-wheel scrolling, and isolated per-game artwork caching so cards never lag or show mismatched covers.
+- **Persistent Scanner & Appearance Settings:** Scanner scopes, launcher/emulator toggles, and custom scan folders now persist in `Data/scan_settings.json` and wire directly into discovery; optics and audio settings persist in `Data/ui_settings.json`.
+- **Automatic Windows Locale for Steam Store:** Automatically detects your Windows language/region for Steam Store lookups (with optional overrides in `Data/artwork_settings.json`) and expands official Steam CDN cover URLs.
+- **Zero-Hardcoding Detection & Versioned SQLite Migrations:** Removed hardcoded per-game SQL/title tables in favor of generic detection, versioned `PRAGMA user_version` migrations, enforced SQLite foreign-key cascades, and tightened sequel/subtitle matching.
+
 ### What's New in v1.1.0
 - **Title-Verified Artwork & Identity Matching:** Validates Steam AppIDs against real game titles before fetching covers, fixes collided AppID mappings, filters Steam64/binary ID junk folders, and prevents distinct games from collapsing during deduplication.
 - **VNDB Integration:** Added public VNDB Kana API support (`api.vndb.org/kana/vn`) as a built-in artwork and metadata provider.
